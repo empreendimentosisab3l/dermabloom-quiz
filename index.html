@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Derma Bloom — Protocolo Anti-Idade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="app">
+    <header id="quiz-header">
+      <img id="logo" src="images/logo.png" alt="Derma Bloom" onerror="this.style.display='none'">
+      <div id="progress-info" hidden>
+        <span id="etapa-label">Etapa 1 de 5</span>
+        <span id="etapa-pct">20%</span>
+      </div>
+      <div class="quiz-progress" id="barra-progresso" hidden>
+        <span id="barra-progresso-fill" class="quiz-progress-bar"></span>
+      </div>
+    </header>
+    <section id="tela-quiz"></section>
+    <section id="tela-analise1" hidden></section>
+    <section id="tela-video1" hidden></section>
+    <section id="tela-analise" hidden></section>
+    <section id="tela-oferta" hidden></section>
+  </main>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
